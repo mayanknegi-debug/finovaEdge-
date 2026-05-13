@@ -1,0 +1,110 @@
+<!-- dashboard.html -->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>FinovaEdge Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <h2 class="logo">FinovaEdge</h2>
+
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+    </div>
+  </nav>
+
+  <div class="dashboard-container">
+
+    <h1 class="dashboard-title">Finance Dashboard</h1>
+
+    <!-- INCOME CARD -->
+    <div class="dashboard-card">
+      <h2>Add Income</h2>
+
+      <input
+        id="incomeInput"
+        type="number"
+        placeholder="Enter Income"
+      >
+
+      <button onclick="addIncome()">Add Income</button>
+    </div>
+
+    <!-- EXPENSE CARD -->
+    <div class="dashboard-card">
+      <h2>Add Expense</h2>
+
+      <input
+        id="expenseName"
+        type="text"
+        placeholder="Expense Name"
+      >
+
+      <input
+        id="expenseAmount"
+        type="number"
+        placeholder="Amount"
+      >
+
+      <button onclick="addExpense()">Add Expense</button>
+    </div>
+
+    <!-- SUMMARY -->
+    <div class="summary-box">
+
+      <div class="summary-card income-card">
+        <h3>Total Income</h3>
+        <p>₹<span id="totalIncome">0</span></p>
+      </div>
+
+      <div class="summary-card expense-card">
+        <h3>Total Expense</h3>
+        <p>₹<span id="totalExpense">0</span></p>
+      </div>
+
+      <div class="summary-card balance-card">
+        <h3>Balance</h3>
+        <p>₹<span id="balance">0</span></p>
+      </div>
+
+    </div>
+
+    <!-- EXPENSE LIST -->
+    <div class="dashboard-card">
+      <h2>Expense History</h2>
+
+      <ul id="expenseList"></ul>
+    </div>
+
+  </div>
+
+  <!-- SAVING STREAK -->
+  <div class="streak-card">
+
+    <h2>🔥 Saving Streak</h2>
+
+    <div class="streak-number" id="streakCount">
+      0
+    </div>
+
+    <p>
+      Days of smart saving habits
+    </p>
+
+    <button onclick="resetStreak()" class="reset-btn">
+      Reset
+    </button>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
